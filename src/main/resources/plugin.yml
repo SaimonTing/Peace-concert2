@@ -1,0 +1,15 @@
+name: PeaceConcert
+version: 0.1.1
+libraries:
+  - javazoom:jlayer:1.0.1
+main: com.peace.concert.PeaceConcert
+api-version: "26.3"
+depend: [voicechat]
+commands:
+  concert:
+    description: Peace Concert
+    usage: "/concert <musicbox|speaker|wire|disc>"
+    permission: peaceconcert.admin
+permissions:
+  peaceconcert.admin:
+    default: op
